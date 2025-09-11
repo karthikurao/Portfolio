@@ -4,7 +4,7 @@
 import AboutSection from '@/components/AboutSection'
 import ContactSection from '@/components/ContactSection'
 import ProjectsSection from '@/components/ProjectsSection'
-import ResumeSection from '@/components/ResumeSection'
+import ResumeSection from '@/components/ModernResumeSection'
 import SkillsSection from '@/components/SkillsSection'
 import { Button } from '@/components/ui/button'
 import { motion } from 'framer-motion'

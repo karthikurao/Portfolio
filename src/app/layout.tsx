@@ -14,9 +14,39 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'Karthik Rao | Portfolio',
-  description: 'Full-Stack Developer & AI Enthusiast',
+  description: 'Full-Stack Developer & AI Enthusiast specializing in web applications, mobile development, and machine learning. View my projects, skills, and experience.',
+  keywords: ['Karthik Rao', 'Full Stack Developer', 'AI Enthusiast', 'Web Developer', 'Mobile Developer', 'Machine Learning', 'Portfolio'],
+  authors: [{ name: 'Karthik U Rao' }],
+  creator: 'Karthik U Rao',
+  robots: 'index, follow',
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: 'https://karthikrao.live',
+    title: 'Karthik Rao | Full-Stack Developer & AI Enthusiast',
+    description: 'Explore my portfolio showcasing full-stack development projects, AI implementations, and technical expertise.',
+    siteName: 'Karthik Rao Portfolio',
+    images: [{
+      url: '/og-image.png',
+      width: 1200,
+      height: 630,
+      alt: 'Karthik Rao Portfolio',
+    }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Karthik Rao | Full-Stack Developer & AI Enthusiast',
+    description: 'Explore my portfolio showcasing full-stack development projects, AI implementations, and technical expertise.',
+    creator: '@igotkarthik',
+    images: ['/og-image.png'],
+  },
   icons: {
     icon: '/favicon.svg',
+    apple: '/favicon.svg',
+  },
+  metadataBase: new URL('https://karthikrao.live'),
+  alternates: {
+    canonical: 'https://karthikrao.live',
   },
 }
 
